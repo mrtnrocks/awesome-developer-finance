@@ -69,6 +69,7 @@ Tools for tracking investments, managing personal finances, or handling business
 APIs and platforms for managing bank accounts, processing payments, and moving money programmatically.
 
 * [Mercury API](https://mercury.com/api) - A robust API for startups to programmatically manage bank accounts, automate payments, and access transaction data.
+* [IMBA Wallet Agent API](https://api-docs.imbawallet.com) - Ed25519-signed REST API (OpenAPI 3.0.3) and MIT MCP servers for issuing prepaid USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), and ~20,000 digital gift cards.
 
 ## Data APIs
 
