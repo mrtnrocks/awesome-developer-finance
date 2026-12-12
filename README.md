@@ -89,6 +89,7 @@ Code libraries and frameworks for quantitative analysis, data manipulation, and 
 Various skills
 
 * [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+* [FeraTerra/quant-execution-skill](https://github.com/FeraTerra/quant-execution-skill) - Portable MIT agent skill and Cursor rules for auditing Polymarket and Hyperliquid wallet fills, simulating whale copy-trading L2 slippage, and testing bots against C++23 L3 FIFO queue priority.
 
 ---
 
