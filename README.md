@@ -46,6 +46,7 @@ Open-source platforms for building, backtesting, and deploying algorithmic tradi
 
 * [freqtrade](https://github.com/freqtrade/freqtrade) - A free, open-source crypto trading bot written in Python. It supports all major exchanges and is controllable via Telegram or a web UI.
 * [NautilusTrader](https://nautilustrader.io/) - A high-performance, open-source platform for quantitative and algorithmic trading, built for speed and reliability.
+* [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - A self-hosted platform for backtesting Python strategies and tracking paper trades.
 * [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) - A quantitative trading and strategy platform featuring stock screening, backtesting, and automated webhook alerts.
 
 ## Investment Research & Analytics
