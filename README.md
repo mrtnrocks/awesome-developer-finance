@@ -69,6 +69,7 @@ Tools for tracking investments, managing personal finances, or handling business
 APIs and platforms for managing bank accounts, processing payments, and moving money programmatically.
 
 * [Mercury API](https://mercury.com/api) - A robust API for startups to programmatically manage bank accounts, automate payments, and access transaction data.
+* [zestify-fee-calc](https://github.com/zestifym1771-sketch/zestify-fee-calc) - Zero-dependency Node.js CLI and MCP server for forward fee/net calculations and reverse-charge gross-up math across Stripe, PayPal, Square, Shopify, Etsy, and Upwork.
 
 ## Data APIs
 
