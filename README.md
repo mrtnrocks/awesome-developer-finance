@@ -69,6 +69,7 @@ Tools for tracking investments, managing personal finances, or handling business
 APIs and platforms for managing bank accounts, processing payments, and moving money programmatically.
 
 * [Mercury API](https://mercury.com/api) - A robust API for startups to programmatically manage bank accounts, automate payments, and access transaction data.
+* [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) - Respond to Stripe chargebacks and disputes before the deadline with a free dispute builder, Visa/Mastercard/Amex/Stripe reason-code library, and remote MCP server (responses are sent from the website by your tap or Autopilot).
 
 ## Data APIs
 
