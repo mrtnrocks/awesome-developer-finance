@@ -89,6 +89,7 @@ Code libraries and frameworks for quantitative analysis, data manipulation, and 
 Various skills
 
 * [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
+* [valuedge-app/investing-skills](https://github.com/valuedge-app/investing-skills) - 16 standalone investing skills for Claude by ValuEdge. Test a stock thesis, reverse a DCF, trace cash, review portfolio risk and replay trades using your own figures. No connector required.
 
 ---
 
