@@ -77,6 +77,7 @@ APIs focused on providing programmable access to financial data for developers a
 * [Adanos Market Sentiment](https://adanos.org/) - API-first stock sentiment data from Reddit, X / FinTwit, News, and Polymarket for developer tools, dashboards, and AI agents.
 * [Financial Datasets](https://www.financialdatasets.ai/) - A financial data API provider built specifically for AI agents and LLMs, offering statements, SEC filings, news, and more.
 * [FXMacroData](https://fxmacrodata.com/) - Macroeconomic indicators, central bank policy rates, FX spot rates, CFTC COT positioning data, and economic release calendars for 18+ currencies via REST API and remote MCP server (`https://fxmacrodata.com/mcp`).
+* [Unhidea Research & Market Intelligence MCP](https://unhidea.com/en/mcp) - Strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 workflow prompts for institutional equity research commentary, cross-bank briefings, live market flash, calendars, and U.S. Congress trades.
 
 ## Quantitative Libraries
 
