@@ -69,6 +69,7 @@ Tools for tracking investments, managing personal finances, or handling business
 APIs and platforms for managing bank accounts, processing payments, and moving money programmatically.
 
 * [Mercury API](https://mercury.com/api) - A robust API for startups to programmatically manage bank accounts, automate payments, and access transaction data.
+* [secuveri](https://secuveri.com/) - An identity and age verification API for fintechs and banks, with document, selfie/liveness and sanctions/PEP checks, a free sandbox and a remote MCP server for AI agents.
 
 ## Data APIs
 
